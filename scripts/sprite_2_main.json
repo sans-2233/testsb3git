@@ -1,0 +1,92 @@
+{
+  "isStage": false,
+  "name": "main",
+  "variables": {},
+  "lists": {},
+  "broadcasts": {},
+  "blocks": {
+    "d]": {
+      "opcode": "event_whenflagclicked",
+      "next": "ca",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 720,
+      "y": 219
+    },
+    "ca": {
+      "opcode": "control_forever",
+      "next": null,
+      "parent": "d]",
+      "inputs": {
+        "SUBSTACK": [
+          2,
+          "cb"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cb": {
+      "opcode": "control_wait",
+      "next": "d^",
+      "parent": "ca",
+      "inputs": {
+        "DURATION": [
+          1,
+          [
+            5,
+            "0"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "d^": {
+      "opcode": "event_broadcast",
+      "next": null,
+      "parent": "cb",
+      "inputs": {
+        "BROADCAST_INPUT": [
+          1,
+          [
+            11,
+            "tick",
+            "NIdME%tjGu14BN4@)wtF"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    }
+  },
+  "comments": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "造型1",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "f5b03886aa60543865a7d1eb61ff5460",
+      "md5ext": "f5b03886aa60543865a7d1eb61ff5460.svg",
+      "rotationCenterX": 3.0603448275861638,
+      "rotationCenterY": 3.0603448275861638
+    }
+  ],
+  "sounds": [],
+  "volume": 100,
+  "layerOrder": 3,
+  "visible": true,
+  "x": 0,
+  "y": 0,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

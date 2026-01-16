@@ -1,0 +1,174 @@
+{
+  "formatVersion": 1,
+  "name": "project",
+  "project": {
+    "monitors": [
+      {
+        "id": "!=$z.g?Z{KhVq`)0!4u1",
+        "mode": "default",
+        "opcode": "data_variable",
+        "params": {
+          "VARIABLE": "fjss"
+        },
+        "spriteName": null,
+        "value": 0,
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 5,
+        "visible": false,
+        "sliderMin": 0,
+        "sliderMax": 100,
+        "isDiscrete": true
+      },
+      {
+        "id": "CA[I`4*(YunrWq72/1S?",
+        "mode": "default",
+        "opcode": "data_variable",
+        "params": {
+          "VARIABLE": "TPS"
+        },
+        "spriteName": null,
+        "value": 0,
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 5,
+        "visible": false,
+        "sliderMin": 0,
+        "sliderMax": 100,
+        "isDiscrete": true
+      },
+      {
+        "id": "CVi3xjw=4!#c*0BR;]X%",
+        "mode": "default",
+        "opcode": "data_variable",
+        "params": {
+          "VARIABLE": "CamX"
+        },
+        "spriteName": null,
+        "value": 0,
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 31,
+        "visible": false,
+        "sliderMin": 0,
+        "sliderMax": 100,
+        "isDiscrete": true
+      },
+      {
+        "id": "a,iUOW(vZUi:=ZX[uot}",
+        "mode": "default",
+        "opcode": "data_variable",
+        "params": {
+          "VARIABLE": "CamY"
+        },
+        "spriteName": null,
+        "value": 0,
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 57,
+        "visible": false,
+        "sliderMin": 0,
+        "sliderMax": 100,
+        "isDiscrete": true
+      },
+      {
+        "id": "f-7dlVuu/tHV~ViF5zA5",
+        "mode": "default",
+        "opcode": "data_variable",
+        "params": {
+          "VARIABLE": "CamZ"
+        },
+        "spriteName": null,
+        "value": 0,
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 83,
+        "visible": false,
+        "sliderMin": 0,
+        "sliderMax": 100,
+        "isDiscrete": true
+      },
+      {
+        "id": "dQ7;q$[,ixJ@t8XLu38]",
+        "mode": "default",
+        "opcode": "data_variable",
+        "params": {
+          "VARIABLE": "调试"
+        },
+        "spriteName": null,
+        "value": 0,
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 109,
+        "visible": false,
+        "sliderMin": 0,
+        "sliderMax": 100,
+        "isDiscrete": true
+      }
+    ],
+    "extensions": [
+      "threedcontainer",
+      "files",
+      "pointerlock"
+    ],
+    "extensionURLs": {
+      "files": "https://extensions.turbowarp.org/files.js",
+      "pointerlock": "https://extensions.turbowarp.org/pointerlock.js"
+    },
+    "meta": {
+      "semver": "3.0.0",
+      "vm": "0.2.0",
+      "agent": "",
+      "platform": {
+        "name": "TurboWarp",
+        "url": "https://turbowarp.org/"
+      }
+    }
+  },
+  "targets": [
+    {
+      "name": "Stage",
+      "isStage": true,
+      "file": "stage.json"
+    },
+    {
+      "name": "render",
+      "isStage": false,
+      "file": "sprite_0_render.json"
+    },
+    {
+      "name": "player",
+      "isStage": false,
+      "file": "sprite_1_player.json"
+    },
+    {
+      "name": "main",
+      "isStage": false,
+      "file": "sprite_2_main.json"
+    }
+  ],
+  "assets": [
+    {
+      "file": "7a781ad61489cf0a693ac62fc65d4b83.svg"
+    },
+    {
+      "file": "927d672925e7b99f7813735c484c6922.svg"
+    },
+    {
+      "file": "f5b03886aa60543865a7d1eb61ff5460.svg"
+    }
+  ],
+  "blocks": [],
+  "plugins": [
+    {
+      "id": "threedcontainer",
+      "file": "threedcontainer.js"
+    }
+  ]
+}
